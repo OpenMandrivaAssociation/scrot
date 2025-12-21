@@ -6,6 +6,10 @@ License:	BSD
 Group:		Graphics
 Source0:	https://github.com/resurrecting-open-source-projects/scrot/archive/%{name}-%{version}.tar.gz
 Url:		https://www.linuxbrit.co.uk
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(giblib)
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(imlib2)
